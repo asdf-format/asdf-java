@@ -41,6 +41,7 @@ public class Asdf {
 
             final LoaderOptions options = new LoaderOptions();
             options.setAllowRecursiveKeys(true);
+	    options.setMaxAliasesForCollections(config.getMaxAliasesForCollections());
             final Yaml yaml = new Yaml(new AsdfNodeConstructor(options, new Resolver(), lowLevelFormat, asdfStandard));
 
             final AsdfNode rawTree = yaml.load(new InputStreamReader(new ByteArrayInputStream(lowLevelFormat.getTreeBytes())));
