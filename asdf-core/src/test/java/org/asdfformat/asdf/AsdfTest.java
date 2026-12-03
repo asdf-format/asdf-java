@@ -13,8 +13,8 @@ public class AsdfTest {
     public class Config {
         @AfterEach
         void afterEach() {
-            // TODO reset maxAliasesForCollections
-            Asdf.configure(b -> b.tempPath(AsdfConfig.DEFAULT.getTempPath()));
+            Asdf.configure(b -> b.tempPath(AsdfConfig.DEFAULT.getTempPath())
+			         .maxAliasesForCollections(AsdfConfig.DEFAULT.getMaxAliasesForCollections()));
         }
 
         @Test
