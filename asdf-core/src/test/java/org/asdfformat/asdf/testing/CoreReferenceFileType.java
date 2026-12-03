@@ -12,6 +12,7 @@ public enum CoreReferenceFileType implements ReferenceFile {
     NDARRAY_FLOAT64_1D_BLOCK_LITTLE,
     NDARRAY_FLOAT64_1D_INLINE,
     NDARRAY_STRUCTURED_1D_BLOCK,
+    ALIAS_100,
     ;
 
     @Override
