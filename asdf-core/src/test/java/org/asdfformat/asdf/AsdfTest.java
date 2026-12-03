@@ -14,7 +14,7 @@ public class AsdfTest {
         @AfterEach
         void afterEach() {
             Asdf.configure(b -> b.tempPath(AsdfConfig.DEFAULT.getTempPath())
-			         .maxAliasesForCollections(AsdfConfig.DEFAULT.getMaxAliasesForCollections()));
+                                 .maxAliasesForCollections(AsdfConfig.DEFAULT.getMaxAliasesForCollections()));
         }
 
         @Test
@@ -26,8 +26,8 @@ public class AsdfTest {
         void testCustomConfig() {
             Asdf.configure(b -> b.tempPath(Paths.get("/some/custom/path")));
             assertEquals(Paths.get("/some/custom/path"), Asdf.getConfig().getTempPath());
-	    Asdf.configure(b -> b.maxAliasesForCollections(100));
-	    assertEquals(100, Asdf.getConfig().getMaxAliasesForCollections());
+            Asdf.configure(b -> b.maxAliasesForCollections(100));
+            assertEquals(100, Asdf.getConfig().getMaxAliasesForCollections());
         }
     }
 }
