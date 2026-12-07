@@ -11,7 +11,9 @@ import java.nio.file.Paths;
 public class AsdfConfig {
     public static final AsdfConfig DEFAULT = AsdfConfig.builder()
             .tempPath(Paths.get(System.getProperty("java.io.tmpdir")))
+            .maxAliasesForCollections(500)
             .build();
 
     private final Path tempPath;
+    private final int maxAliasesForCollections;
 }
